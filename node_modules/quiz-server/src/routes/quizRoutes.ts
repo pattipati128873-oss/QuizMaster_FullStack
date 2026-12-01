@@ -1,0 +1,1 @@
+import { Router } from "express"; import { QuizController } from "../controllers/quizController"; const router=Router(); const c=new QuizController(); router.get("/",c.list); router.get("/:id",c.get); router.post("/:id/submit",c.submit); export default router;
